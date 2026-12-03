@@ -1,74 +1,79 @@
-<div align="center">
-  <img src="./banner.svg" alt="João Fernandes - Integrax" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://integraxofc.com.br" target="_blank">
-    <img src="https://shields.io" alt="Portfólio Integrax" />
-  </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-  <a href="https://wa.me." target="_blank">
-    <img src="https://shields.io" alt="WhatsApp" />
-  </a>
-  <a href="mailto:joaocostacomercial07@gmail.com">
-    <img src="https://shields.io" alt="E-mail" />
-  </a>
-</div>
-
-<br/>
-
-### Sobre mim
-
-Sou fundador da **[Integrax](https://integraxofc.com.br)**, agência especializada em Web Design e desenvolvimento digital sob medida, e estudante de **Engenharia de Software** (3º semestre). 
-
-Uno design estratégico, engenharia de front-end e **Inteligência Artificial aplicada** para transformar ideias em produtos digitais de alta conversão:
-
-- **Web Design & Interfaces:** Landing pages de alta conversão, páginas de vendas, sites institucionais, redesigns, portfólios, blogs e lojas virtuais.
-- **Experiências Interativas:** Desenvolvimento de interfaces fluidas com micro-interações e animações avançadas.
-- **Soluções com IA:** Implementação de LLMs, agentes autônomos, bots inteligentes e automações personalizadas para negócios.
-
----
-
-### Projetos Entregues (Clientes Integrax)
-
-> *Por questões de segurança e confidencialidade comercial, os códigos-fonte de clientes permanecem privados. Você pode conferir os resultados ao vivo abaixo ou acessar o [portfólio completo](https://integraxofc.com.br).*
-
-| Projeto | Categoria | Destaque da Entrega |
-| :--- | :--- | :--- |
-| **Dynamis X** | Institucional | Sistema de gestão de multas para frotas explicado em uma interface clara e direta. |
-| **GL Estética Automotiva** | Landing Page | Foco visual de alto impacto na primeira dobra para conversão imediata. |
-| **Estúdio T Art** | Institucional | Arquitetura multi-página destacando cinco especialidades fotográficas. |
-| **Viaje Mais** | Landing Page | Experiência orientada à geração de roteiros personalizados direto no WhatsApp. |
-| **Gautama Tattoo Studio** | Landing Page | Organização visual por estilos de arte com fluxo de agendamento rápido. |
-
----
-
-### Laboratório & Showcases Animados (Em Construção)
-
-Repositórios abertos focados em explorar o limite de animações web, interatividade e direção de arte:
-
-- 🏎️ **Lewis Hamilton — Career Experience** *(Em breve)* · *Narrativa editorial interativa com linha do tempo horizontal no scroll e telemetria animada.*
-- 💳 **Fintech & Digital Banking Concept** *(Em breve)* · *Interface financeira moderna com cartões 3D interativos, glassmorphism e simuladores dinâmicos.*
-- 🎧 **Interactive Album Experience** *(Em breve)* · *Landing page conceitual de lançamento musical com transições fluidas e elementos sincronizados.*
-
----
-
-### Stack & Ferramentas
-
-<div align="left">
-  <img src="https://skillicons.dev" alt="Tecnologias" />
-</div>
-
----
-
-### Vamos conversar?
-
-Precisa de um site sob medida, uma página animada de alto impacto ou integrar Inteligência Artificial no seu negócio?
-
-- 💬 **WhatsApp:** [(47) 99664-9644](https://wa.me.)
-- 📧 **E-mail:** [joaocostacomercial07@gmail.com](mailto:joaocostacomercial07@gmail.com)
-- 🌐 **Agência:** [integraxofc.com.br](https://integraxofc.com.br)
+<svg fill="none" viewBox="0 0 850 200" width="850" height="200" xmlns="http://w3.org">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://w3.org">
+      <style>
+        @keyframes shine {
+          0% { background-position: 200% center; }
+          100% { background-position: -200% center; }
+        }
+        @keyframes pulseGlow {
+          0%, 100% { opacity: 0.4; transform: scale(1); }
+          50% { opacity: 0.8; transform: scale(1.05); }
+        }
+        .container {
+          width: 100%;
+          height: 200px;
+          background: #09090b;
+          border: 1px solid #27272a;
+          border-radius: 16px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          position: relative;
+          overflow: hidden;
+          box-sizing: border-box;
+        }
+        .glow {
+          position: absolute;
+          width: 320px;
+          height: 120px;
+          background: radial-gradient(circle, rgba(99,102,241,0.25) 0%, rgba(0,0,0,0) 70%);
+          animation: pulseGlow 4s ease-in-out infinite;
+          pointer-events: none;
+        }
+        .badge {
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          color: #a1a1aa;
+          border: 1px solid #27272a;
+          background: rgba(24, 24, 27, 0.8);
+          padding: 4px 12px;
+          border-radius: 999px;
+          margin-bottom: 12px;
+          z-index: 1;
+        }
+        .title {
+          font-size: 38px;
+          font-weight: 800;
+          margin: 0;
+          letter-spacing: -0.03em;
+          background: linear-gradient(90deg, #ffffff 20%, #818cf8 50%, #ffffff 80%);
+          background-size: 200% auto;
+          color: #fff;
+          background-clip: text;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          animation: shine 4.5s linear infinite;
+          z-index: 1;
+        }
+        .subtitle {
+          font-size: 15px;
+          color: #a1a1aa;
+          margin-top: 8px;
+          font-weight: 400;
+          z-index: 1;
+        }
+      </style>
+      <div class="container">
+        <div class="glow"></div>
+        <div class="badge">INTEGRAX · WEB DESIGN &amp; IA</div>
+        <h1 class="title">João Fernandes</h1>
+        <p class="subtitle">Engenharia de Software · Sites Animados · LLMs &amp; Agentes Autônomos</p>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
