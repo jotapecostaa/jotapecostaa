@@ -1,74 +1,38 @@
-<div align="center">
-  <img src="./banner.svg" alt="João Fernandes - Integrax" width="100%" />
-</div>
+![Banner Integrax](banner.svg)
 
-<br/>
-
-<div align="center">
-  <a href="https://integraxofc.com.br" target="_blank">
-    <img src="https://shields.io" alt="Portfólio Integrax" />
-  </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-  <a href="https://wa.me." target="_blank">
-    <img src="https://shields.io" alt="WhatsApp" />
-  </a>
-  <a href="mailto:joaocostacomercial07@gmail.com">
-    <img src="https://shields.io" alt="E-mail" />
-  </a>
-</div>
-
-<br/>
-
-### Sobre mim
-
-Sou fundador da **[Integrax](https://integraxofc.com.br)**, agência especializada em Web Design e desenvolvimento digital sob medida, e estudante de **Engenharia de Software** (3º semestre). 
-
-Uno design estratégico, engenharia de front-end e **Inteligência Artificial aplicada** para transformar ideias em produtos digitais de alta conversão:
-
-- **Web Design & Interfaces:** Landing pages de alta conversão, páginas de vendas, sites institucionais, redesigns, portfólios, blogs e lojas virtuais.
-- **Experiências Interativas:** Desenvolvimento de interfaces fluidas com micro-interações e animações avançadas.
-- **Soluções com IA:** Implementação de LLMs, agentes autônomos, bots inteligentes e automações personalizadas para negócios.
+[![Portfólio Integrax](https://shields.io)](https://integraxofc.com.br)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![WhatsApp](https://shields.io)](https://wa.me.)
+[![E-mail](https://shields.io)](mailto:joaocostacomercial07@gmail.com)
 
 ---
 
-### Projetos Entregues (Clientes Integrax)
+### 🚀 Sobre mim
 
-> *Por questões de segurança e confidencialidade comercial, os códigos-fonte de clientes permanecem privados. Você pode conferir os resultados ao vivo abaixo ou acessar o [portfólio completo](https://integraxofc.com.br).*
-
-| Projeto | Categoria | Destaque da Entrega |
-| :--- | :--- | :--- |
-| **Dynamis X** | Institucional | Sistema de gestão de multas para frotas explicado em uma interface clara e direta. |
-| **GL Estética Automotiva** | Landing Page | Foco visual de alto impacto na primeira dobra para conversão imediata. |
-| **Estúdio T Art** | Institucional | Arquitetura multi-página destacando cinco especialidades fotográficas. |
-| **Viaje Mais** | Landing Page | Experiência orientada à geração de roteiros personalizados direto no WhatsApp. |
-| **Gautama Tattoo Studio** | Landing Page | Organização visual por estilos de arte com fluxo de agendamento rápido. |
+Fundador da **[Integrax](https://integraxofc.com.br)** e estudante de **Engenharia de Software (3º semestre)**. Transformo negócios com Web Design sob medida, interfaces animadas de alto impacto e soluções de **Inteligência Artificial (LLMs, Agentes e Bots)**.
 
 ---
 
-### Laboratório & Showcases Animados (Em Construção)
+### 🎨 Vitrine de Projetos Entregues (Integrax)
 
-Repositórios abertos focados em explorar o limite de animações web, interatividade e direção de arte:
+| **Dynamis X** · *Sistema & Institucional* | **GL Estética Automotiva** · *Landing Page* |
+| :---: | :---: |
+| ![Dynamis X](https://integraxofc.com.br) | ![GL Estética](https://integraxofc.com.br) |
+| **Estúdio T Art** · *Fotografia Multi-página* | **Gautama Tattoo Studio** · *Landing Page* |
+| ![Estúdio T Art](https://integraxofc.com.br) | ![Gautama Tattoo](https://integraxofc.com.br) |
 
-- 🏎️ **Lewis Hamilton — Career Experience** *(Em breve)* · *Narrativa editorial interativa com linha do tempo horizontal no scroll e telemetria animada.*
-- 💳 **Fintech & Digital Banking Concept** *(Em breve)* · *Interface financeira moderna com cartões 3D interativos, glassmorphism e simuladores dinâmicos.*
-- 🎧 **Interactive Album Experience** *(Em breve)* · *Landing page conceitual de lançamento musical com transições fluidas e elementos sincronizados.*
-
----
-
-### Stack & Ferramentas
-
-<div align="left">
-  <img src="https://skillicons.dev" alt="Tecnologias" />
-</div>
+👉 **[Ver todos os 10+ projetos no Portfólio Oficial](https://integraxofc.com.br)**
 
 ---
 
-### Vamos conversar?
+### 🧪 Laboratório & Showcases Animados (Em Construção)
 
-Precisa de um site sob medida, uma página animada de alto impacto ou integrar Inteligência Artificial no seu negócio?
+- 🏎️ **Lewis Hamilton — Career Experience** *(Em desenvolvimento)*
+- 💳 **Fintech & Digital Banking Concept** *(Em desenvolvimento)*
+- 🎧 **Interactive Album Experience** *(Em desenvolvimento)*
 
-- 💬 **WhatsApp:** [(47) 99664-9644](https://wa.me.)
-- 📧 **E-mail:** [joaocostacomercial07@gmail.com](mailto:joaocostacomercial07@gmail.com)
-- 🌐 **Agência:** [integraxofc.com.br](https://integraxofc.com.br)
+---
+
+### ⚡ Stack & Tecnologias
+
+![My Skills](https://skillicons.dev)
